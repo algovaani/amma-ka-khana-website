@@ -1,9 +1,7 @@
 import React, { useState } from 'react';
 
-export default function Navbar({ view, setView, cart, onCartOpen }) {
+export default function Navbar({ view, setView }) {
     const [mobileOpen, setMobileOpen] = useState(false);
-
-    const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
 
     const handleNavClick = (targetView) => {
         setView(targetView);
@@ -19,7 +17,7 @@ export default function Navbar({ view, setView, cart, onCartOpen }) {
                             <img src="/logo.jpg" alt="Amma Ka Khanna Logo" className="logo-image" />
                             <div>
                                 <span className="logo-text">Amma Ka Khanna</span>
-                                <span className="logo-sub">Ghar Se, Ghar Tak</span>
+                                <span className="logo-sub">Ghar Jaisa Swaad</span>
                             </div>
                         </span>
                     </div>
@@ -54,33 +52,20 @@ export default function Navbar({ view, setView, cart, onCartOpen }) {
                                 className={`nav-link ${view === 'contact' ? 'active' : ''}`}
                                 onClick={() => handleNavClick('contact')}
                             >
-                                Pickup Location
+                                Contact
                             </span>
                         </li>
                         <li>
-                            <span 
-                                className="nav-link" 
-                                style={{ 
-                                    color: 'var(--primary)', 
-                                    fontWeight: 700, 
-                                    border: '1.5px dashed var(--primary)', 
-                                    padding: '5px 14px', 
-                                    borderRadius: '8px',
-                                    display: 'inline-block'
-                                }}
-                                onClick={() => handleNavClick('kitchen')}
+                            <a 
+                                href="/apk/AmmaKaKhanna.apk" 
+                                className="nav-link"
+                                download="AmmaKaKhanna.apk"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}
                             >
-                                Amma's Kitchen Panel 👩‍🍳
-                            </span>
-                        </li>
-                        <li>
-                            <button 
-                                className="nav-cart-btn" 
-                                onClick={onCartOpen}
-                                aria-label="Open shopping cart"
-                            >
-                                🛒 {totalQty > 0 && <span className="cart-count">{totalQty}</span>}
-                            </button>
+                                User App 📱
+                            </a>
                         </li>
                     </ul>
 
