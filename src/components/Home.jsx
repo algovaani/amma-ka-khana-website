@@ -87,6 +87,27 @@ export default function Home({ setView }) {
                 </div>
             </section>
 
+
+            {/* App Download Banner */}
+            <section className="app-download-section">
+                <div className="container">
+                    <div className="app-download-card">
+                        <div className="app-download-content">
+                            <h2 className="app-download-title">For better experience, download the Amma Ka Khanna app now 📱</h2>
+                            <p className="app-download-subtitle">Get instant notifications when your meals are prepared, track your pickup orders easily, and browse local home kitchens right from your phone.</p>
+                            <div className="app-download-buttons">
+                                <a href="/apk/AmmaKaKhanna.apk" download="AmmaKaKhanna.apk" className="btn btn-app-android">
+                                    <span>🤖</span> Download Android App
+                                </a>
+                                <a href="#" onClick={(e) => { e.preventDefault(); alert("iOS App is coming soon to the App Store!"); }} className="btn btn-app-ios">
+                                    <span>🍎</span> Download iOS App
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             {/* Testimonials */}
             <section className="section-padding" style={{ backgroundColor: 'var(--bg-white)' }}>
                 <div className="container">
