@@ -1,23 +1,36 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
-import Menu from './components/Menu';
+import Meal from './components/Meal';
 import About from './components/About';
 import Contact from './components/Contact';
+import PrivacyPolicy from './components/PrivacyPolicy';
+import TermsConditions from './components/TermsConditions';
+import RefundPolicy from './components/RefundPolicy';
 
 export default function App() {
     const [view, setView] = useState('home');
+
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [view]);
 
     const renderMainView = () => {
         switch (view) {
             case 'home':
                 return <Home setView={setView} />;
             case 'menu':
-                return <Menu />;
+                return <Meal />;
             case 'about':
                 return <About />;
             case 'contact':
                 return <Contact />;
+            case 'privacy':
+                return <PrivacyPolicy />;
+            case 'terms':
+                return <TermsConditions />;
+            case 'refund':
+                return <RefundPolicy />;
             default:
                 return <Home setView={setView} />;
         }
@@ -48,9 +61,17 @@ export default function App() {
                             <h3>Quick Links</h3>
                             <ul>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('home')}>Home</span></li>
-                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('menu')}>Today's Menu</span></li>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('menu')}>Meal</span></li>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('about')}>Our Story</span></li>
-                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('contact')}>Contact</span></li>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('contact')}>Contact Us</span></li>
+                            </ul>
+                        </div>
+                        <div className="footer-section">
+                            <h3>Policies</h3>
+                            <ul>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('privacy')}>Privacy Policy</span></li>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('terms')}>Terms & Conditions</span></li>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('refund')}>Refund Policy</span></li>
                             </ul>
                         </div>
                         <div className="footer-section">

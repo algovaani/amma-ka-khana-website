@@ -36,7 +36,7 @@ export default function Navbar({ view, setView }) {
                                 className={`nav-link ${view === 'menu' ? 'active' : ''}`}
                                 onClick={() => handleNavClick('menu')}
                             >
-                                Today's Menu
+                                Meal
                             </span>
                         </li>
                         <li>
@@ -52,7 +52,7 @@ export default function Navbar({ view, setView }) {
                                 className={`nav-link ${view === 'contact' ? 'active' : ''}`}
                                 onClick={() => handleNavClick('contact')}
                             >
-                                Contact
+                                Contact Us
                             </span>
                         </li>
                         <li>

@@ -1,8 +1,8 @@
 import React from 'react';
-import { MENU_ITEMS } from '../MenuData';
+import { MEAL_ITEMS } from '../MealData';
 
 export default function Home({ setView }) {
-    const featuredDishes = MENU_ITEMS.slice(0, 3);
+    const featuredDishes = MEAL_ITEMS.slice(0, 3);
 
     return (
         <main>
@@ -19,15 +19,15 @@ export default function Home({ setView }) {
                                 Experience the purity and love of home-cooked meals. No chemical preservatives, no heavy oils—just fresh, delicious food made in a warm home kitchen. Order now and pick it up hot from our doorstep.
                             </p>
                             <div className="hero-buttons">
-                                <button onClick={() => setView('menu')} className="btn btn-primary">Browse Today's Menu 🍽️</button>
+                                <button onClick={() => setView('menu')} className="btn btn-primary">Browse Meals 🍽️</button>
                                 <button onClick={() => setView('about')} className="btn btn-secondary">Read Our Story 📖</button>
                             </div>
                         </div>
                         <div className="hero-image-wrapper">
                             <div className="hero-circle-bg"></div>
                             <div className="hero-img-card" style={{ transform: 'rotate(2deg)', padding: '0', overflow: 'hidden' }}>
-                                <img src="/images/dal_tadka.jpg" alt="Fresh Dal Tadka" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
-                                <div className="hero-food-caption" style={{ padding: '15px' }}>Fresh Dal Tadka & Jeera Rice</div>
+                                <img src="/images/special_veg_thali.jpg" alt="Homemade Special Veg Thali" style={{ width: '100%', height: '240px', objectFit: 'cover' }} />
+                                <div className="hero-food-caption" style={{ padding: '15px' }}>Homemade Special Veg Thali</div>
                             </div>
                         </div>
                     </div>
@@ -50,7 +50,7 @@ export default function Home({ setView }) {
                         <div className="feature-card">
                             <div className="feature-icon">📱</div>
                             <h3>2. Browse Nearby Kitchens</h3>
-                            <p>Browse our active daily menu, check which local home kitchen is cooking your dish, and order directly.</p>
+                            <p>Browse our active daily meals, check which local home kitchen is cooking your dish, and order directly.</p>
                         </div>
                         <div className="feature-card">
                             <div className="feature-icon">🚶</div>
@@ -82,7 +82,7 @@ export default function Home({ setView }) {
                         ))}
                     </div>
                     <div style={{ textAlign: 'center', marginTop: '50px' }}>
-                        <button onClick={() => setView('menu')} className="btn btn-outline">View Full Menu & Locations</button>
+                        <button onClick={() => setView('menu')} className="btn btn-outline">View Full Meals & Locations</button>
                     </div>
                 </div>
             </section>
