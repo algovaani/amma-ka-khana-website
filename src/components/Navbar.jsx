@@ -14,9 +14,9 @@ export default function Navbar({ view, setView }) {
                 <nav className="nav-wrapper">
                     <div className="logo">
                         <span style={{ cursor: 'pointer' }} onClick={() => handleNavClick('home')} className="logo-link">
-                            <img src="/logo.jpg" alt="Amma Ka Khanna Logo" className="logo-image" />
+                            <img src="/logo.jpg" alt="Amma Ka Khana Logo" className="logo-image" />
                             <div>
-                                <span className="logo-text">Amma Ka Khanna</span>
+                                <span className="logo-text">Amma Ka Khana</span>
                                 <span className="logo-sub">Ghar Jaisa Swaad</span>
                             </div>
                         </span>
@@ -41,6 +41,14 @@ export default function Navbar({ view, setView }) {
                         </li>
                         <li>
                             <span 
+                                className={`nav-link ${view === 'registration' ? 'active' : ''}`}
+                                onClick={() => handleNavClick('registration')}
+                            >
+                                How to Register
+                            </span>
+                        </li>
+                        <li>
+                            <span 
                                 className={`nav-link ${view === 'about' ? 'active' : ''}`}
                                 onClick={() => handleNavClick('about')}
                             >
@@ -57,9 +65,9 @@ export default function Navbar({ view, setView }) {
                         </li>
                         <li>
                             <a 
-                                href="/apk/AmmaKaKhanna.apk" 
+                                href="/apk/AmmaKaKhana.apk" 
                                 className="nav-link"
-                                download="AmmaKaKhanna.apk"
+                                download="AmmaKaKhana.apk"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}

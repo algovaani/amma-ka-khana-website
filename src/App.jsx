@@ -7,6 +7,8 @@ import Contact from './components/Contact';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsConditions from './components/TermsConditions';
 import RefundPolicy from './components/RefundPolicy';
+import RegistrationSteps from './components/RegistrationSteps';
+
 
 export default function App() {
     const [view, setView] = useState('home');
@@ -31,6 +33,8 @@ export default function App() {
                 return <TermsConditions />;
             case 'refund':
                 return <RefundPolicy />;
+            case 'registration':
+                return <RegistrationSteps />;
             default:
                 return <Home setView={setView} />;
         }
@@ -52,12 +56,12 @@ export default function App() {
                     <div className="footer-content">
                         <div className="footer-section">
                             <div className="footer-logo">
-                                <img src="/logo.jpg" alt="Amma Ka Khanna Logo" className="logo-image" style={{ height: '40px', width: '40px', border: '1.5px solid var(--secondary)' }} />
-                                <span className="footer-logo-text">Amma Ka Khanna</span>
+                                <img src="/logo.jpg" alt="Amma Ka Khana Logo" className="logo-image" style={{ height: '40px', width: '40px', border: '1.5px solid var(--secondary)' }} />
+                                <span className="footer-logo-text">Amma Ka Khana</span>
                             </div>
                             <p style={{ marginTop: '15px' }}>A community-driven initiative bringing healthy, pure, homestyle food from local mothers' kitchens straight to your plates via customer self-pickup.</p>
                             <div className="footer-app-downloads" style={{ marginTop: '20px', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-                                <a href="/apk/AmmaKaKhanna.apk" download="AmmaKaKhanna.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
+                                <a href="/apk/AmmaKaKhana.apk" download="AmmaKaKhana.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
                                     <svg fill="currentColor" viewBox="0 0 24 24" width="16" height="16" style={{ flexShrink: 0 }}><path d="M17.523 15.3l1.816 3.146a.5.5 0 01-.176.682l-.482.279a.5.5 0 01-.683-.177L16.16 16.05a11.954 11.954 0 01-8.319 0l-1.82 3.179a.5.5 0 01-.682.177l-.482-.278a.5.5 0 01-.177-.683L6.48 15.3A10.957 10.957 0 012 5.923H22a10.957 10.957 0 01-4.477 9.377zM7.5 10a1 1 0 100-2 1 1 0 000 2zm9 0a1 1 0 100-2 1 1 0 000 2z"/></svg>
                                     Android App
                                 </a>
@@ -72,6 +76,7 @@ export default function App() {
                             <ul>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('home')}>Home</span></li>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('menu')}>Meal</span></li>
+                                <li><span style={{ cursor: 'pointer' }} onClick={() => setView('registration')}>How to Register</span></li>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('about')}>Our Story</span></li>
                                 <li><span style={{ cursor: 'pointer' }} onClick={() => setView('contact')}>Contact Us</span></li>
                             </ul>
@@ -102,7 +107,7 @@ export default function App() {
                         </div>
                     </div>
                     <div className="footer-bottom">
-                        <p>&copy; 2026 Amma Ka Khanna. Made with ❤️ for delicious home food. All rights reserved.</p>
+                        <p>&copy; 2026 Amma Ka Khana. Made with ❤️ for delicious home food. All rights reserved.</p>
                     </div>
                 </div>
             </footer>

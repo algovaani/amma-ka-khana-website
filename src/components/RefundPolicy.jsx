@@ -15,7 +15,7 @@ export default function RefundPolicy() {
                     <div className="policy-content">
                         <h2>1. Cancellation Policy</h2>
                         <p>
-                            Since all dishes on Amma Ka Khanna are prepared fresh to order by independent home cooks, cancellations are restricted:
+                            Since all dishes on Amma Ka Khana are prepared fresh to order by independent home cooks, cancellations are restricted:
                         </p>
                         <ul>
                             <li>You can cancel your order and get a full refund within <strong>10 minutes</strong> of placing it.</li>

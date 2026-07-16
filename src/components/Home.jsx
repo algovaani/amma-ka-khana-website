@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { MEAL_ITEMS } from '../MealData';
 
 export default function Home({ setView }) {
     const featuredDishes = MEAL_ITEMS.slice(0, 3);
+    const [stepTab, setStepTab] = useState('customer');
 
     return (
         <main>
@@ -38,7 +39,7 @@ export default function Home({ setView }) {
             <section className="section-padding" style={{ backgroundColor: 'var(--bg-white)' }}>
                 <div className="container">
                     <div className="section-header">
-                        <h2 className="section-title">How Amma Ka Khanna Works</h2>
+                        <h2 className="section-title">How Amma Ka Khana Works</h2>
                         <p className="section-subtitle">A simple, direct, and zero-fee approach to eating healthy homemade food daily.</p>
                     </div>
                     <div className="features-grid">
@@ -61,8 +62,126 @@ export default function Home({ setView }) {
                 </div>
             </section>
 
+
+            {/* Registration Steps Gallery */}
+            <section className="section-padding" style={{ backgroundColor: 'var(--bg-cream)', borderTop: '1px solid rgba(43, 45, 66, 0.05)', borderBottom: '1px solid rgba(43, 45, 66, 0.05)' }}>
+                <div className="container">
+                    <div className="section-header" style={{ marginBottom: '40px' }}>
+                        <h2 className="section-title">Registration Steps Gallery</h2>
+                        <p className="section-subtitle">Get started in just a few simple steps. Select your registration type below to see how it works.</p>
+                    </div>
+
+                    {/* Step Tabs */}
+                    <div className="steps-tabs" style={{ display: 'flex', justifyContent: 'center', gap: '15px', marginBottom: '40px', flexWrap: 'wrap' }}>
+                        <button 
+                            className={`btn ${stepTab === 'customer' ? 'btn-primary' : 'btn-outline'}`}
+                            onClick={() => setStepTab('customer')}
+                            style={{ minWidth: '220px' }}
+                        >
+                            📱 Customer Registration
+                        </button>
+                        <button 
+                            className={`btn ${stepTab === 'cook' ? 'btn-primary' : 'btn-outline'}`}
+                            onClick={() => setStepTab('cook')}
+                            style={{ minWidth: '220px' }}
+                        >
+                            👩‍🍳 Partner Cook (Amma)
+                        </button>
+                    </div>
+
+                    {/* Steps Gallery Grid */}
+                    {stepTab === 'customer' ? (
+                        <div className="steps-grid">
+                            <div className="step-card">
+                                <div className="step-badge">Step 01</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_customer_1.jpg" alt="Download App" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Download the App</h3>
+                                    <p>Download our secure Android APK from our website and install it on your smartphone.</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 02</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_customer_2.jpg" alt="OTP Verification" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Quick OTP Sign In</h3>
+                                    <p>Enter your mobile number to receive a secure one-time passcode for instant account setup.</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 03</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_customer_3.jpg" alt="Find Kitchen" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Locate Nearby Kitchens</h3>
+                                    <p>Set your location block to search active home-kitchens preparing meals in your neighborhood.</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 04</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_customer_4.jpg" alt="Order Meal" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Enjoy Homestyle Meals</h3>
+                                    <p>Select your favorite traditional veg thalis, order directly, and pick up hot from Amma's doorstep!</p>
+                                </div>
+                            </div>
+                        </div>
+                    ) : (
+                        <div className="steps-grid">
+                            <div className="step-card">
+                                <div className="step-badge">Step 01</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_cook_1.jpg" alt="Apply Online" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Submit Application</h3>
+                                    <p>Fill out the basic details on our registration page or contact us to apply as a home cook partner.</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 02</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_cook_2.jpg" alt="Hygiene Audit" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Kitchen Hygiene Audit</h3>
+                                    <p>Our verification team schedules a quick visit to inspect safety, cleanliness, and food quality standards.</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 03</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_cook_3.jpg" alt="Upload Menu" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Upload Your Menu</h3>
+                                    <p>Configure your signature dishes, select pricing, and set cooking slots (lunch/dinner schedules).</p>
+                                </div>
+                            </div>
+                            <div className="step-card">
+                                <div className="step-badge">Step 04</div>
+                                <div className="step-image-box">
+                                    <img src="/images/reg_cook_4.jpg" alt="Start Earning" className="step-image" />
+                                </div>
+                                <div className="step-info">
+                                    <h3>Serve & Earn</h3>
+                                    <p>Accept nearby orders, cook fresh meals in your home kitchen, and hand them over to pickup customers!</p>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+                </div>
+            </section>
+
             {/* Specialties Section */}
-            <section className="section-padding">
+            <section className="section-padding" style={{ backgroundColor: 'var(--bg-white)' }}>
                 <div className="container">
                     <div className="section-header">
                         <h2 className="section-title">Today's Specialties</h2>
@@ -93,10 +212,10 @@ export default function Home({ setView }) {
                 <div className="container">
                     <div className="app-download-card">
                         <div className="app-download-content">
-                            <h2 className="app-download-title">For better experience, download the Amma Ka Khanna app now 📱</h2>
+                            <h2 className="app-download-title">For better experience, download the Amma Ka Khana app now 📱</h2>
                             <p className="app-download-subtitle">Get instant notifications when your meals are prepared, track your pickup orders easily, and browse local home kitchens right from your phone.</p>
                             <div className="app-download-buttons">
-                                <a href="/apk/AmmaKaKhanna.apk" download="AmmaKaKhanna.apk" className="btn btn-app-android">
+                                <a href="/apk/AmmaKaKhana.apk" download="AmmaKaKhana.apk" className="btn btn-app-android">
                                     <span>🤖</span> Download Android App
                                 </a>
                                 <a href="#" onClick={(e) => { e.preventDefault(); alert("iOS App is coming soon to the App Store!"); }} className="btn btn-app-ios">
@@ -118,7 +237,7 @@ export default function Home({ setView }) {
                     <div className="features-grid">
                         <div className="feature-card" style={{ textAlign: 'left', padding: '30px' }}>
                             <div style={{ color: 'var(--secondary)', fontSize: '1.2rem', marginBottom: '10px' }}>⭐⭐⭐⭐⭐</div>
-                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Since I started ordering from Amma Ka Khanna, my stomach issues have completely stopped. It feels exactly like my mother's cooking in Delhi. And the pickup is so easy since her kitchen is just 5 minutes away!"</p>
+                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Since I started ordering from Amma Ka Khana, my stomach issues have completely stopped. It feels exactly like my mother's cooking in Delhi. And the pickup is so easy since her kitchen is just 5 minutes away!"</p>
                             <h4 style={{ fontSize: '1rem' }}>- Rohan Sharma (Software Engineer)</h4>
                         </div>
                         <div className="feature-card" style={{ textAlign: 'left', padding: '30px' }}>

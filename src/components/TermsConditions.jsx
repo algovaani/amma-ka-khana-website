@@ -15,12 +15,12 @@ export default function TermsConditions() {
                     <div className="policy-content">
                         <h2>1. Acceptance of Terms</h2>
                         <p>
-                            By accessing and using the Amma Ka Khanna website or mobile application, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please do not use our services.
+                            By accessing and using the Amma Ka Khana website or mobile application, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please do not use our services.
                         </p>
 
                         <h2>2. Description of Service</h2>
                         <p>
-                            Amma Ka Khanna is a community platform that connects local home cooks ("Ammas") who cook fresh, pure vegetarian meals in their home kitchens with neighborhood customers. 
+                            Amma Ka Khana is a community platform that connects local home cooks ("Ammas") who cook fresh, pure vegetarian meals in their home kitchens with neighborhood customers. 
                         </p>
                         <p style={{ fontWeight: '600', color: 'var(--primary)' }}>
                             ⚠️ CRITICAL: We operate exclusively on a customer self-pickup model. We do not provide home delivery services. Customers are fully responsible for collecting their ordered food directly from the kitchen address shown at checkout.

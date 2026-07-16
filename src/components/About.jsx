@@ -20,7 +20,7 @@ export default function About() {
                             <p className="story-lead">"Ghar Ka Khana Sabse Achha" — We believe that nothing compares to the comfort of home food.</p>
                             
                             <p className="story-text">
-                                Amma Ka Khanna started during a conversation when Amma noticed that many young working professionals, students, and senior citizens in our apartment complex were relying on heavy restaurant food daily. They missed the light, nourishing taste of a home-cooked meal.
+                                Amma Ka Khana started during a conversation when Amma noticed that many young working professionals, students, and senior citizens in our apartment complex were relying on heavy restaurant food daily. They missed the light, nourishing taste of a home-cooked meal.
                             </p>
                             
                             <p className="story-text">
