@@ -45,7 +45,7 @@ export default function TermsConditions() {
 
                         <h2>6. Governing Law</h2>
                         <p>
-                            These terms shall be governed by and construed in accordance with the local consumer protection laws and regulations. For any disputes or suggestions, please contact us at support@ammakhanna.local.
+                            These terms shall be governed by and construed in accordance with the local consumer protection laws and regulations. For any disputes or suggestions, please contact us at app.ammakakhana@gmail.com.
                         </p>
                     </div>
                 </div>

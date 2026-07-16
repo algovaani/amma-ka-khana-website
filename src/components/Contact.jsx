@@ -28,7 +28,7 @@ export default function Contact() {
                                     <div className="contact-icon">✉️</div>
                                     <div>
                                         <h3>Email</h3>
-                                        <p>support@ammakhanna.local</p>
+                                        <p>app.ammakakhana@gmail.com</p>
                                     </div>
                                 </div>
                                 <div className="contact-item">

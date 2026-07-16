@@ -53,7 +53,7 @@ export default function PrivacyPolicy() {
                             If you have questions, comments, or concerns about this Privacy Policy, please reach out to us at:
                         </p>
                         <p style={{ fontWeight: '600' }}>
-                            Email: support@ammakhanna.local
+                            Email: app.ammakakhana@gmail.com
                         </p>
                     </div>
                 </div>

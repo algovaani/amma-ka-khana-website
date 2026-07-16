@@ -41,16 +41,6 @@ export default function RefundPolicy() {
                             <li>Provide an incorrect pickup location or make an error in order selection.</li>
                         </ul>
 
-                        <h2>4. How to Request a Refund</h2>
-                        <p>
-                            To file a refund request, please send an email containing your Order ID, mobile number, and a description of the issue to:
-                        </p>
-                        <p style={{ fontWeight: '600', color: 'var(--primary)' }}>
-                            support@ammakhanna.local
-                        </p>
-                        <p>
-                            Refund requests must be raised within <strong>4 hours</strong> of the scheduled pickup slot. Once approved, refunds are processed back to your original payment method within 3 to 5 business days.
-                        </p>
                     </div>
                 </div>
             </section>
