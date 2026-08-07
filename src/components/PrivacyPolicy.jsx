@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
                     <div className="policy-content">
                         <h2>1. Introduction</h2>
                         <p>
-                            Welcome to Amma Ka Khana ("we," "our," or "us"). We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website or use our self-pickup mobile application.
+                            Welcome to ghar swaad ("we," "our," or "us"). We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website or use our self-pickup mobile application.
                         </p>
 
                         <h2>2. Information We Collect</h2>

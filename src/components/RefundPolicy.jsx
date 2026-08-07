@@ -15,7 +15,7 @@ export default function RefundPolicy() {
                     <div className="policy-content">
                         <h2>1. Cancellation Policy</h2>
                         <p>
-                            Since all dishes on Amma Ka Khana are prepared fresh to order by independent home cooks, cancellations are restricted:
+                            Since all dishes on ghar swaad are prepared fresh to order by independent home cooks, cancellations are restricted:
                         </p>
                         <ul>
                             <li>You can cancel your order and get a full refund within <strong>10 minutes</strong> of placing it.</li>
@@ -37,7 +37,7 @@ export default function RefundPolicy() {
                             We cannot issue refunds or credits if you:
                         </p>
                         <ul>
-                            <li>Fail to pick up the food from the designated kitchen during the selected slot (Lunch: 12:00 PM - 3:00 PM / Dinner: 7:30 PM - 10:00 PM).</li>
+                            <li>Fail to pick up the food from the designated kitchen during the selected slot (Lunch: 07:00 AM - 10:30 AM / Dinner: 7:30 PM - 10:00 PM).</li>
                             <li>Provide an incorrect pickup location or make an error in order selection.</li>
                         </ul>
 

@@ -16,7 +16,7 @@ export default function Navbar({ view, setView }) {
                         <span style={{ cursor: 'pointer' }} onClick={() => handleNavClick('home')} className="logo-link">
                             <img src="/logo.jpg" alt="Amma Ka Khana Logo" className="logo-image" />
                             <div>
-                                <span className="logo-text">Amma Ka Khana</span>
+                                <span className="logo-text">GHAR SWAAD</span>
                                 <span className="logo-sub">Ghar Jaisa Swaad</span>
                             </div>
                         </span>

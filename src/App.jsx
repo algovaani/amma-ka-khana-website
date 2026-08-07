@@ -56,12 +56,12 @@ export default function App() {
                     <div className="footer-content">
                         <div className="footer-section">
                             <div className="footer-logo">
-                                <img src="/logo.jpg" alt="Amma Ka Khana Logo" className="logo-image" style={{ height: '40px', width: '40px', border: '1.5px solid var(--secondary)' }} />
-                                <span className="footer-logo-text">Amma Ka Khana</span>
+                                <img src="/logo.jpg" alt="GHAR SWAAD Logo" className="logo-image" style={{ height: '40px', width: '40px', border: '1.5px solid var(--secondary)' }} />
+                                <span className="footer-logo-text">GHAR SWAAD</span>
                             </div>
                             <p style={{ marginTop: '15px' }}>A community-driven initiative bringing healthy, pure, homestyle food from local mothers' kitchens straight to your plates via customer self-pickup.</p>
                             <div className="footer-app-downloads" style={{ marginTop: '20px', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-                                <a href="/apk/AmmaKaKhana.apk" download="AmmaKaKhana.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
+                                <a href="/apk/gharswaad.apk" download="gharswaad.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
                                     <svg fill="currentColor" viewBox="0 0 24 24" width="16" height="16" style={{ flexShrink: 0 }}><path d="M17.523 15.3l1.816 3.146a.5.5 0 01-.176.682l-.482.279a.5.5 0 01-.683-.177L16.16 16.05a11.954 11.954 0 01-8.319 0l-1.82 3.179a.5.5 0 01-.682.177l-.482-.278a.5.5 0 01-.177-.683L6.48 15.3A10.957 10.957 0 012 5.923H22a10.957 10.957 0 01-4.477 9.377zM7.5 10a1 1 0 100-2 1 1 0 000 2zm9 0a1 1 0 100-2 1 1 0 000 2z"/></svg>
                                     Android App
                                 </a>
@@ -91,7 +91,7 @@ export default function App() {
                         </div>
                         <div className="footer-section">
                             <h3>Pickup Timings</h3>
-                            <p style={{ color: 'var(--gray-dark)', marginBottom: '8px' }}><strong>Lunch:</strong> 12:00 PM - 3:00 PM</p>
+                            <p style={{ color: 'var(--gray-dark)', marginBottom: '8px' }}><strong>Lunch:</strong> 07:00 AM - 10:30 AM</p>
                             <p style={{ color: 'var(--gray-dark)', marginBottom: '15px' }}><strong>Dinner:</strong> 7:30 PM - 10:00 PM</p>
                             <div className="social-links">
                                 <a href="https://www.facebook.com/profile.php?id=61591907310839" className="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
@@ -107,7 +107,7 @@ export default function App() {
                         </div>
                     </div>
                     <div className="footer-bottom">
-                        <p>&copy; 2026 Amma Ka Khana. Made with ❤️ for delicious home food. All rights reserved.</p>
+                        <p>&copy; 2026ghar swaad. Made with ❤️ by ghar swaad for delicious home food. All rights reserved.</p>
                     </div>
                 </div>
             </footer>

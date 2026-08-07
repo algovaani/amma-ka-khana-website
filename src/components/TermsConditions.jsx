@@ -15,12 +15,12 @@ export default function TermsConditions() {
                     <div className="policy-content">
                         <h2>1. Acceptance of Terms</h2>
                         <p>
-                            By accessing and using the Amma Ka Khana website or mobile application, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please do not use our services.
+                            By accessing and using the ghar swaad website or mobile application, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, please do not use our services.
                         </p>
 
                         <h2>2. Description of Service</h2>
                         <p>
-                            Amma Ka Khana is a community platform that connects local home cooks ("Ammas") who cook fresh, pure vegetarian meals in their home kitchens with neighborhood customers. 
+                            ghar swaad is a community platform that connects local home cooks ("Ammas") who cook fresh, pure vegetarian meals in their home kitchens with neighborhood customers. 
                         </p>
                         <p style={{ fontWeight: '600', color: 'var(--primary)' }}>
                             ⚠️ CRITICAL: We operate exclusively on a customer self-pickup model. We do not provide home delivery services. Customers are fully responsible for collecting their ordered food directly from the kitchen address shown at checkout.
@@ -29,7 +29,7 @@ export default function TermsConditions() {
                         <h2>3. Ordering and Pickups</h2>
                         <ul>
                             <li><strong>Quantities:</strong> Food is prepared in small, limited quantities daily to preserve home purity. Items are subject to availability.</li>
-                            <li><strong>Timings:</strong> You must select a pickup slot (Lunch: 12:00 PM - 3:00 PM or Dinner: 7:30 PM - 10:00 PM) when ordering. You must pick up your food within this slot.</li>
+                            <li><strong>Timings:</strong> You must select a pickup slot (Lunch: 07:00 AM - 10:30 AM or Dinner: 7:30 PM - 10:00 PM) when ordering. You must pick up your food within this slot.</li>
                             <li><strong>Preparation:</strong> The home cook will start preparing the food fresh. Please check the app status to see when it is ready before heading out.</li>
                         </ul>
 

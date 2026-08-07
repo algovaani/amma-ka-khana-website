@@ -39,7 +39,7 @@ export default function Home({ setView }) {
             <section className="section-padding" style={{ backgroundColor: 'var(--bg-white)' }}>
                 <div className="container">
                     <div className="section-header">
-                        <h2 className="section-title">How Amma Ka Khana Works</h2>
+                        <h2 className="section-title">How ghar swaad Works</h2>
                         <p className="section-subtitle">A simple, direct, and zero-fee approach to eating healthy homemade food daily.</p>
                     </div>
                     <div className="features-grid">
@@ -212,10 +212,10 @@ export default function Home({ setView }) {
                 <div className="container">
                     <div className="app-download-card">
                         <div className="app-download-content">
-                            <h2 className="app-download-title">For better experience, download the Amma Ka Khana app now 📱</h2>
+                            <h2 className="app-download-title">For better experience, download the ghar swaad app now 📱</h2>
                             <p className="app-download-subtitle">Get instant notifications when your meals are prepared, track your pickup orders easily, and browse local home kitchens right from your phone.</p>
                             <div className="app-download-buttons">
-                                <a href="/apk/AmmaKaKhana.apk" download="AmmaKaKhana.apk" className="btn btn-app-android">
+                                <a href="/apk/GHARSWAD.apk" download="GHARSWAD.apk" className="btn btn-app-android">
                                     <span>🤖</span> Download Android App
                                 </a>
                                 <a href="#" onClick={(e) => { e.preventDefault(); alert("iOS App is coming soon to the App Store!"); }} className="btn btn-app-ios">

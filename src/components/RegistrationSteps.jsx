@@ -8,7 +8,7 @@ export default function RegistrationSteps() {
             <section className="page-header">
                 <div className="container">
                     <h1>How to Register</h1>
-                    <p>Get started with Amma Ka Khana in just a few simple steps</p>
+                    <p>Get started with ghar swaad in just a few simple steps</p>
                 </div>
             </section>
 

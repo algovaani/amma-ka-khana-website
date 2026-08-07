@@ -35,7 +35,7 @@ export default function Contact() {
                                     <div className="contact-icon">🕐</div>
                                     <div>
                                         <h3>Hours</h3>
-                                        <p>Lunch Slot: 12:00 PM - 3:00 PM<br />
+                                        <p>Lunch Slot: 07:00 AM - 10:30 AM<br />
                                            Dinner Slot: 7:30 PM - 10:00 PM<br />
                                            Daily (Mon - Sun)</p>
                                     </div>
