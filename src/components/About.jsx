@@ -6,21 +6,21 @@ export default function About() {
             <section className="section-padding" style={{ paddingTop: '50px' }}>
                 <div className="container">
                     <div className="section-header" style={{ marginBottom: '50px' }}>
-                        <h1 className="section-title" style={{ fontSize: '2.5rem' }}>The Story Behind Amma's Kitchen</h1>
+                        <h1 className="section-title" style={{ fontSize: '2.5rem' }}>The Story Behind Ghar's Kitchen</h1>
                         <p className="section-subtitle">Bringing pure taste, health, and a mother's affection to the community.</p>
                     </div>
 
                     <div className="about-grid">
                         <div className="about-image">
                             <div className="about-image-emoji">👩‍🍳</div>
-                            <h3 style={{ fontSize: '1.5rem', marginBottom: '10px' }}>Cooked by Amma (Mrs. Savitri Devi)</h3>
+                            <h3 style={{ fontSize: '1.5rem', marginBottom: '10px' }}>Cooked by Ghar (Mrs. Savitri Devi)</h3>
                             <p style={{ color: 'var(--dark-light)', fontSize: '0.9rem' }}>Cooking with over 35 years of family experience.</p>
                         </div>
                         <div className="about-content">
                             <p className="story-lead">"Ghar Ka Khana Sabse Achha" — We believe that nothing compares to the comfort of home food.</p>
                             
                             <p className="story-text">
-                                ghar swaad started during a conversation when Amma noticed that many young working professionals, students, and senior citizens in our apartment complex were relying on heavy restaurant food daily. They missed the light, nourishing taste of a home-cooked meal.
+                                ghar swaad started during a conversation when Ghar noticed that many young working professionals, students, and senior citizens in our apartment complex were relying on heavy restaurant food daily. They missed the light, nourishing taste of a home-cooked meal.
                             </p>
                             
                             <p className="story-text">

@@ -15,7 +15,7 @@ export default function Home({ setView }) {
                             <div className="badge-tag">
                                 <span>🟢</span> 100% Pure Veg & Homemade Food
                             </div>
-                            <h1 className="hero-title">Ghar Ka Swad, <br/><span>Amma Ke Hath Se</span></h1>
+                            <h1 className="hero-title">Ghar Ka Swaad, <br/><span> Ghar Jaisa Swaad</span></h1>
                             <p className="hero-subtitle">
                                 Experience the purity and love of home-cooked meals. No chemical preservatives, no heavy oils—just fresh, delicious food made in a warm home kitchen. Order now and pick it up hot from our doorstep.
                             </p>
@@ -45,8 +45,8 @@ export default function Home({ setView }) {
                     <div className="features-grid">
                         <div className="feature-card">
                             <div className="feature-icon">👩‍🍳</div>
-                            <h3>1. Ammas Cook Fresh</h3>
-                            <p>Independent home cooks (Ammas) source fresh vegetables and prepare homestyle food daily in their own kitchens.</p>
+                            <h3>1. Ghar Cook Fresh</h3>
+                            <p>Independent home cooks (Ghar) source fresh vegetables and prepare homestyle food daily in their own kitchens.</p>
                         </div>
                         <div className="feature-card">
                             <div className="feature-icon">📱</div>
@@ -56,7 +56,7 @@ export default function Home({ setView }) {
                         <div className="feature-card">
                             <div className="feature-icon">🚶</div>
                             <h3>3. Customer Self-Pickup</h3>
-                            <p>Skip delivery charges! Walk or drive down to the respective Amma's house to collect your piping-hot home food.</p>
+                            <p>Skip delivery charges! Walk or drive down to the respective Ghar's house to collect your piping-hot home food.</p>
                         </div>
                     </div>
                 </div>
@@ -85,7 +85,7 @@ export default function Home({ setView }) {
                             onClick={() => setStepTab('cook')}
                             style={{ minWidth: '220px' }}
                         >
-                            👩‍🍳 Partner Cook (Amma)
+                            👩‍🍳 Partner Cook (Ghar)
                         </button>
                     </div>
 
@@ -129,7 +129,7 @@ export default function Home({ setView }) {
                                 </div>
                                 <div className="step-info">
                                     <h3>Enjoy Homestyle Meals</h3>
-                                    <p>Select your favorite traditional veg thalis, order directly, and pick up hot from Amma's doorstep!</p>
+                                    <p>Select your favorite traditional veg thalis, order directly, and pick up hot from Ghar's doorstep!</p>
                                 </div>
                             </div>
                         </div>
@@ -237,12 +237,12 @@ export default function Home({ setView }) {
                     <div className="features-grid">
                         <div className="feature-card" style={{ textAlign: 'left', padding: '30px' }}>
                             <div style={{ color: 'var(--secondary)', fontSize: '1.2rem', marginBottom: '10px' }}>⭐⭐⭐⭐⭐</div>
-                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Since I started ordering from Amma Ka Khana, my stomach issues have completely stopped. It feels exactly like my mother's cooking in Delhi. And the pickup is so easy since her kitchen is just 5 minutes away!"</p>
+                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Since I started ordering from Ghar Jaisa Swaad, my stomach issues have completely stopped. It feels exactly like my mother's cooking in Delhi. And the pickup is so easy since her kitchen is just 5 minutes away!"</p>
                             <h4 style={{ fontSize: '1rem' }}>- Rohan Sharma (Software Engineer)</h4>
                         </div>
                         <div className="feature-card" style={{ textAlign: 'left', padding: '30px' }}>
                             <div style={{ color: 'var(--secondary)', fontSize: '1.2rem', marginBottom: '10px' }}>⭐⭐⭐⭐⭐</div>
-                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Her Phulkas are so soft and puff up beautifully even after reaching home. Amma's Dal Tadka has that simple ghee aroma that you can never get in commercial restaurants. Pure hygiene!"</p>
+                            <p style={{ fontStyle: 'italic', color: 'var(--dark-light)', marginBottom: '15px' }}>"Her Phulkas are so soft and puff up beautifully even after reaching home. Ghar Swaad Dal Tadka has that simple ghee aroma that you can never get in commercial restaurants. Pure hygiene!"</p>
                             <h4 style={{ fontSize: '1rem' }}>- Sneha Patel (College Student)</h4>
                         </div>
                         <div className="feature-card" style={{ textAlign: 'left', padding: '30px' }}>

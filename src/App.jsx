@@ -107,7 +107,7 @@ export default function App() {
                         </div>
                     </div>
                     <div className="footer-bottom">
-                        <p>&copy; 2026ghar swaad. Made with ❤️ by ghar swaad for delicious home food. All rights reserved.</p>
+                        <p>&copy; 2026 Ghar Swaad. Made with ❤️ by Ghar Swaad for delicious home food. All rights reserved.</p>
                     </div>
                 </div>
             </footer>
