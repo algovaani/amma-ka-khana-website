@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import logoImg from '../assets/ghar-swaad-logo.png';
 
 export default function Navbar({ view, setView }) {
     const [mobileOpen, setMobileOpen] = useState(false);
@@ -14,11 +15,7 @@ export default function Navbar({ view, setView }) {
                 <nav className="nav-wrapper">
                     <div className="logo">
                         <span style={{ cursor: 'pointer' }} onClick={() => handleNavClick('home')} className="logo-link">
-                            <img src="/logo.jpg" alt="Ghar swaad Logo" className="logo-image" />
-                            <div>
-                                <span className="logo-text">GHAR SWAAD</span>
-                                <span className="logo-sub">Ghar Jaisa Swaad</span>
-                            </div>
+                            <img src={logoImg} alt="GharSwaad" className="logo-image" />
                         </span>
                     </div>
 

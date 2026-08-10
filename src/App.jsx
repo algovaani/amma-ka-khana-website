@@ -8,6 +8,7 @@ import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsConditions from './components/TermsConditions';
 import RefundPolicy from './components/RefundPolicy';
 import RegistrationSteps from './components/RegistrationSteps';
+import logoImg from './assets/ghar-swaad-logo.png';
 
 
 export default function App() {
@@ -56,16 +57,15 @@ export default function App() {
                     <div className="footer-content">
                         <div className="footer-section">
                             <div className="footer-logo">
-                                <img src="/logo.jpg" alt="GHAR SWAAD Logo" className="logo-image" style={{ height: '40px', width: '40px', border: '1.5px solid var(--secondary)' }} />
-                                <span className="footer-logo-text">GHAR SWAAD</span>
+                                <img src={logoImg} alt="GharSwaad" className="logo-image footer-logo-image" />
                             </div>
                             <p style={{ marginTop: '15px' }}>A community-driven initiative bringing healthy, pure, homestyle food from local mothers' kitchens straight to your plates via customer self-pickup.</p>
                             <div className="footer-app-downloads" style={{ marginTop: '20px', display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-                                <a href="/apk/gharswaad.apk" download="gharswaad.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
+                                <a href="/apk/gharswaad.apk" download="gharswaad.apk" className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(43,45,66,0.05)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(43,45,66,0.12)', color: 'var(--dark-light)', transition: 'var(--transition)' }}>
                                     <svg fill="currentColor" viewBox="0 0 24 24" width="16" height="16" style={{ flexShrink: 0 }}><path d="M17.523 15.3l1.816 3.146a.5.5 0 01-.176.682l-.482.279a.5.5 0 01-.683-.177L16.16 16.05a11.954 11.954 0 01-8.319 0l-1.82 3.179a.5.5 0 01-.682.177l-.482-.278a.5.5 0 01-.177-.683L6.48 15.3A10.957 10.957 0 012 5.923H22a10.957 10.957 0 01-4.477 9.377zM7.5 10a1 1 0 100-2 1 1 0 000 2zm9 0a1 1 0 100-2 1 1 0 000 2z"/></svg>
                                     Android App
                                 </a>
-                                <a href="#" onClick={(e) => { e.preventDefault(); alert("iOS App is coming soon to the App Store!"); }} className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(255,255,255,0.06)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--gray-light)', transition: 'var(--transition)' }}>
+                                <a href="#" onClick={(e) => { e.preventDefault(); alert("iOS App is coming soon to the App Store!"); }} className="footer-app-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(43,45,66,0.05)', padding: '8px 12px', borderRadius: '8px', fontSize: '0.85rem', border: '1px solid rgba(43,45,66,0.12)', color: 'var(--dark-light)', transition: 'var(--transition)' }}>
                                     <svg fill="currentColor" viewBox="0 0 24 24" width="16" height="16" style={{ flexShrink: 0 }}><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.21.67-2.93 1.49-.62.69-1.16 1.84-1.01 2.96 1.12.09 2.27-.58 2.95-1.39z"/></svg>
                                     iOS App
                                 </a>

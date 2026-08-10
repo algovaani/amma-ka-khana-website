@@ -57,6 +57,19 @@ img {
     display: block;
 }
 
+img.logo-image {
+    width: auto;
+    height: 72px;
+    max-width: 300px;
+    flex-shrink: 0;
+}
+
+img.logo-image.footer-logo-image {
+    height: 64px;
+    max-width: 280px;
+    background: transparent;
+}
+
 .container {
     width: 90%;
     max-width: 1200px;
@@ -162,18 +175,30 @@ h1, h2, h3, h4 {
 }
 
 .logo-image {
-    height: 52px;
-    width: 52px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid var(--primary);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    height: 72px;
+    width: auto;
+    max-width: 300px;
+    flex-shrink: 0;
+    border-radius: 0;
+    object-fit: contain;
+    background: transparent;
+    border: none;
+    box-shadow: none;
     transition: var(--transition);
 }
 
 .logo-image:hover {
-    transform: scale(1.08) rotate(5deg);
-    border-color: var(--secondary);
+    transform: scale(1.04);
+}
+
+.footer-logo-image {
+    height: 64px;
+    max-width: 280px;
+    width: auto;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    display: block;
 }
 
 .logo-text {
@@ -1317,10 +1342,11 @@ h1, h2, h3, h4 {
    ========================================== */
 
 .main-footer {
-    background-color: var(--dark);
-    color: var(--gray-light);
+    background-color: var(--bg-cream);
+    color: var(--dark-light);
     padding: 70px 0 30px 0;
     margin-top: 80px;
+    border-top: 1px solid rgba(43, 45, 66, 0.08);
 }
 
 .footer-content {
@@ -1331,7 +1357,7 @@ h1, h2, h3, h4 {
 }
 
 .footer-section h3 {
-    color: var(--bg-white);
+    color: var(--dark);
     margin-bottom: 25px;
     font-size: 1.25rem;
     position: relative;
@@ -1358,12 +1384,12 @@ h1, h2, h3, h4 {
     font-family: var(--font-heading);
     font-size: 1.4rem;
     font-weight: 800;
-    color: var(--bg-white);
+    color: var(--dark);
 }
 
 .footer-section p {
     font-size: 0.9rem;
-    color: var(--gray-dark);
+    color: var(--dark-light);
 }
 
 .footer-section ul {
@@ -1373,12 +1399,12 @@ h1, h2, h3, h4 {
 }
 
 .footer-section ul a {
-    color: var(--gray-dark);
+    color: var(--dark-light);
     font-size: 0.9rem;
 }
 
 .footer-section ul a:hover {
-    color: var(--secondary);
+    color: var(--primary);
     padding-left: 5px;
 }
 
@@ -1387,11 +1413,11 @@ h1, h2, h3, h4 {
     gap: 10px;
     margin-bottom: 15px;
     font-size: 0.9rem;
-    color: var(--gray-dark);
+    color: var(--dark-light);
 }
 
 .footer-contact-item span {
-    color: var(--secondary);
+    color: var(--primary);
 }
 
 .social-links {
@@ -1403,12 +1429,12 @@ h1, h2, h3, h4 {
     width: 38px;
     height: 38px;
     border-radius: 50%;
-    background-color: rgba(255,255,255,0.05);
+    background-color: rgba(43, 45, 66, 0.06);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.1rem;
-    color: var(--gray-light);
+    color: var(--dark-light);
     transition: var(--transition);
 }
 
@@ -1419,11 +1445,11 @@ h1, h2, h3, h4 {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,0.08);
+    border-top: 1px solid rgba(43, 45, 66, 0.08);
     padding-top: 30px;
     text-align: center;
     font-size: 0.85rem;
-    color: var(--gray-dark);
+    color: var(--dark-light);
 }
 
 /* ==========================================
@@ -1681,14 +1707,14 @@ h1, h2, h3, h4 {
 }
 
 .footer-section ul span {
-    color: var(--gray-dark);
+    color: var(--dark-light);
     font-size: 0.9rem;
     transition: var(--transition);
     display: inline-block;
 }
 
 .footer-section ul span:hover {
-    color: var(--secondary);
+    color: var(--primary);
     padding-left: 5px;
 }
 
@@ -1759,8 +1785,8 @@ h1, h2, h3, h4 {
         font-size: 0.7rem;
     }
     .logo-image {
-        height: 40px;
-        width: 40px;
+        height: 52px;
+        max-width: 200px;
     }
     .page-header h1 {
         font-size: 2rem;
